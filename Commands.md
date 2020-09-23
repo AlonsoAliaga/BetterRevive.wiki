@@ -14,12 +14,12 @@ There is only one command: **/betterrevive**\
 **Permission:** betterrevive.bleeding
 **Permission to view locations:** betterrevive.bleeding.locations
 
-### /betterrevive check <player>
+### /betterrevive check \<player>
 **Description:** Check if a player is bleeding\
 **Permission:** betterrevive.check
 **Permission to view locations:** betterrevive.check.locations
 
-### /betterrevive revive <player>
+### /betterrevive revive \<player>
 **Description:** Revive a player\
 **Permission:** betterrevive.admin.revive
 
@@ -27,7 +27,7 @@ There is only one command: **/betterrevive**\
 **Description:** Give up while bleeding\
 **Permission:** betterrevive.giveup
 
-### /giveup <player>
+### /giveup \<player>
 **Description:** Give up while bleeding\
 **Permission:** betterrevive.giveup.others
 
