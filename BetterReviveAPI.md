@@ -34,3 +34,5 @@ When player is revived.
 When player give up with life.
 ### PlayerBledOutEvent
 When player bled out.
+### PlayerStartRevivingPlayerEvent
+When player attempts to revive another player. This is **NOT called** when a player is already reviving someone and other player right click the player too.
